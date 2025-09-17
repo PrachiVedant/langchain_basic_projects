@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+env/
+venv/
+v_env/
+.vscode/
+*.sqlite3
+
+# Model files
+models/
+llama-2-7b-chat-hf/
+*.bin
+
+# Streamlit
+.streamlit/
+
+# OS files
+.DS_Store
+Thumbs.db
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.env
+.env
+venv/
+.v_env/
+.vscode/
+*.sqlite3
+
+# Model files
+models/
+llama-2-7b-chat-hf/
+*.bin
+
+# Streamlit
+.streamlit/
+
+# OS files
+.DS_Store
+Thumbs.db
